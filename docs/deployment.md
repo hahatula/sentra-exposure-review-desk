@@ -1,6 +1,6 @@
 # Render Free preparation
 
-Local review is pending. Nothing has been published. Do not create remote resources or incur charges during local review.
+The candidate passed the requested local review and authorized GitHub publication and Render Free deployment. Nothing has been published yet. Paid services and charges remain outside the authorized scope.
 
 The [Free service documentation](https://render.com/docs/free) says a free web service cannot receive private network traffic. Both entries in [render.yaml](../render.yaml) are public Docker web services with plan free, /health probes and automatic deploys disabled. The local Compose hostname works only in Compose. Render must use the scorer’s public HTTPS origin. The desk image generates desk.sqlite during the build and reads it without a disk mount. The scorer image has no database file.
 

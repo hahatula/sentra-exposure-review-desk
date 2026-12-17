@@ -1,6 +1,6 @@
 # Build status
 
-Local implementation is complete and ready for candidate workflow review. Publication is pending that review. No remote resources have been created.
+Local implementation and the three requested candidate workflow checks are complete. The candidate authorized GitHub publication and Render Free deployment. No remote resources have been created yet.
 
 ## Implemented
 
@@ -23,4 +23,4 @@ Browser launch was blocked inside the coding sandbox; the main session completed
 
 ## Next
 
-Use docs/acceptance.md for the candidate review. Then publish the repository, replace temporary links, verify Render account free allowances, deploy and repeat the workflow on a cold public visit. Account limits and public cold-start behavior remain unverified.
+Publish the repository, replace temporary links, verify Render account free allowances, deploy and repeat the workflow on a cold public visit. See docs/acceptance.md for the confirmed manual checks. Account limits and public cold-start behavior remain unverified.

@@ -4,7 +4,7 @@ Status: approved for local implementation and Render Free preparation. Manual wo
 
 Target: Sentra, Senior Full Stack Engineer.
 Selected proposal: Exposure Review Desk.
-Proposed repository: `~/repos/sentra-exposure-review-desk`.
+Proposed repository: `~/repos/showcases/sentra-exposure-review-desk`.
 Coding agent: Codex CLI.
 
 ## Finished outcome

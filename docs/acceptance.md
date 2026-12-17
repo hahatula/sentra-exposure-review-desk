@@ -8,4 +8,12 @@ Open [Exposure Review Desk](http://127.0.0.1:5180/). Start with Northstar Labs a
 - [ ] Reopen a filtered URL. Confirm it uses the current organization. Open Diagnostics and refresh. Check service health, counters, two plans and matching row counts.
 - [ ] Repeat at mobile width. Check the controls, readable rows, drawer and close action without horizontal scrolling.
 
-Manual approval is pending. Record issues and resolve them before publication. After an authorized deployment, repeat on a cold public visit.
+## Candidate review result
+
+The candidate confirmed completion of the three requested manual checks and authorized publication:
+
+- [x] Filter Payment + Public and open an asset.
+- [x] Switch scoring policies and inspect the explanation.
+- [x] Switch organizations, try pagination and open Diagnostics.
+
+The expanded checklist above remains available for regression review; mobile and URL behavior passed automated browser checks, but were not separately confirmed by the candidate. Repeat the primary workflow after deployment, including a cold public visit.

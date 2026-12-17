@@ -4,7 +4,7 @@ Which cloud assets expose payment data, and why should a reviewer investigate on
 
 [Local demo](http://127.0.0.1:5180/) · [Public payment investigation](http://127.0.0.1:5180/?sensitivity=Payment&exposure=Public) · [GitHub repository search](https://github.com/search?q=sentra-exposure-review-desk&type=repositories)
 
-Public demo and repository URLs are pending manual approval. Set `VITE_GITHUB_URL` to the repository URL before building to replace the search link in the interface.
+Public demo and repository URLs are pending deployment. Set `VITE_GITHUB_URL` to the repository URL before building to replace the search link in the interface.
 
 ## Run locally
 
@@ -45,4 +45,4 @@ React, TypeScript, Vite and TanStack Query keep filtered server data separate fr
 
 [Architecture and formulas](docs/architecture.md) · [HTTP examples](docs/api.md) · [Render Free preparation](docs/deployment.md) · [Manual acceptance](docs/acceptance.md) · [Verification log](docs/progress.md)
 
-AI assistance was used to implement the application, generate synthetic fixtures, write tests and prepare documentation. Human workflow review is pending.
+AI assistance was used to implement the application, generate synthetic fixtures, write tests and prepare documentation. The candidate completed the requested manual workflow review before publication.
