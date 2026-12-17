@@ -2,9 +2,9 @@
 
 Which cloud assets expose payment data, and why should a reviewer investigate one first? This interactive work sample ranks 50,000 deterministic synthetic assets across Northstar Labs and Cobalt Systems. It performs no cloud discovery and contains no customer data. Scores are illustrative and independent of Sentra’s model.
 
-[Local demo](http://127.0.0.1:5180/) · [Public payment investigation](http://127.0.0.1:5180/?sensitivity=Payment&exposure=Public) · [GitHub repository search](https://github.com/search?q=sentra-exposure-review-desk&type=repositories)
+[Local demo](http://127.0.0.1:5180/) · [Public payment investigation](http://127.0.0.1:5180/?sensitivity=Payment&exposure=Public) · [GitHub repository](https://github.com/hahatula/sentra-exposure-review-desk)
 
-Public demo and repository URLs are pending deployment. Set `VITE_GITHUB_URL` to the repository URL before building to replace the search link in the interface.
+Public deployment is pending. The repository is prepared for `hahatula/sentra-exposure-review-desk`; creation and push are pending. `VITE_GITHUB_URL` can override the repository link when building a fork.
 
 ## Run locally
 

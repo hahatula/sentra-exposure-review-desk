@@ -322,7 +322,7 @@ export function DiagnosticsView({ org }: { org: number }) {
 }
 export const github =
   import.meta.env.VITE_GITHUB_URL ||
-  'https://github.com/search?q=sentra-exposure-review-desk&type=repositories'
+  'https://github.com/hahatula/sentra-exposure-review-desk'
 export function Guide() {
   return (
     <>
@@ -365,8 +365,7 @@ export function Guide() {
         production authentication.
       </p>
       <a href={github}>
-        GitHub{' '}
-        {import.meta.env.VITE_GITHUB_URL ? 'repository' : 'repository search'}{' '}
+        GitHub repository{' '}
         <ExternalLink size={14} />
       </a>
     </>

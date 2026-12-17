@@ -417,7 +417,7 @@ function Desk({ org }: { org: number }) {
         <footer className="between">
           Exposure Review Desk
           <a href={github}>
-            GitHub {import.meta.env.VITE_GITHUB_URL ? '' : 'search'} ↗
+            GitHub ↗
           </a>
         </footer>
       </main>
