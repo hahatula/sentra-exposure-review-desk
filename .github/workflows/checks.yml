@@ -19,7 +19,9 @@ jobs:
       - run: npm run e2e
       - run: docker compose up -d --build
       - run: |
-          curl --retry 12 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:8101/health
-          curl --retry 12 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:5180/api/assets/0-00001 | grep '"total":80'
+          curl --retry 12 --retry-all-errors --retry-delay 2 --max-time 10 -fsS http://127.0.0.1:8101/health
+          curl --retry 12 --retry-all-errors --retry-delay 2 --max-time 10 -fsS http://127.0.0.1:5180/api/assets/0-00001 | grep '"total":80'
+      - if: failure()
+        run: docker compose logs --no-color --tail 100
       - if: always()
         run: docker compose down
