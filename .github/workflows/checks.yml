@@ -1,0 +1,25 @@
+name: Verify desk
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - run: docker compose up -d --build
+      - run: |
+          curl --retry 12 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:8101/health
+          curl --retry 12 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:5180/api/assets/0-00001 | grep '"total":80'
+      - if: always()
+        run: docker compose down

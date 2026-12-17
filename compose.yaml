@@ -1,0 +1,16 @@
+services:
+  scoring:
+    build:
+      context: .
+      dockerfile: Dockerfile.scoring
+    ports:
+      - "127.0.0.1:8101:8101"
+  desk:
+    build: .
+    environment:
+      SCORING_URL: http://scoring:8101
+    ports:
+      - "127.0.0.1:8100:8100"
+      - "127.0.0.1:5180:8100"
+    depends_on:
+      - scoring

@@ -1,0 +1,14 @@
+FROM node:24-bookworm AS build
+WORKDIR /desk
+COPY . .
+RUN npm ci --ignore-scripts && npm run build && npm prune --omit=dev --ignore-scripts
+
+FROM node:24-bookworm-slim
+WORKDIR /desk
+ENV NODE_ENV=production
+COPY --from=build /desk/package.json ./
+COPY --from=build /desk/node_modules ./node_modules
+COPY --from=build /desk/dist/scoring ./dist/scoring
+USER node
+EXPOSE 8101
+CMD ["node", "dist/scoring/main.js"]

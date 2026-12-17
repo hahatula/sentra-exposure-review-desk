@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: exposure-review-scorer
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.scoring
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+  - type: web
+    name: exposure-review-desk
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SCORING_URL
+        sync: false
