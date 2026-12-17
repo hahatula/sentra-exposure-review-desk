@@ -3,16 +3,27 @@ services:
     name: exposure-review-scorer
     runtime: docker
     plan: free
+    region: frankfurt
     dockerfilePath: ./Dockerfile.scoring
+    envVars:
+      - key: PUBLIC_URL
+        fromService:
+          type: web
+          name: exposure-review-scorer
+          envVarKey: RENDER_EXTERNAL_URL
     healthCheckPath: /health
     autoDeployTrigger: "off"
   - type: web
     name: exposure-review-desk
     runtime: docker
     plan: free
+    region: frankfurt
     dockerfilePath: ./Dockerfile
     healthCheckPath: /health
     autoDeployTrigger: "off"
     envVars:
       - key: SCORING_URL
-        sync: false
+        fromService:
+          type: web
+          name: exposure-review-scorer
+          envVarKey: PUBLIC_URL
