@@ -1,6 +1,6 @@
 # Build status
 
-Local implementation and the three requested candidate workflow checks are complete. The candidate authorized GitHub publication and Render Free deployment. The public GitHub repository is https://github.com/hahatula/sentra-exposure-review-desk. Render deployment is pending account access.
+Local implementation and the three requested candidate workflow checks are complete. The candidate authorized GitHub publication and Render Free deployment. The public GitHub repository is https://github.com/hahatula/sentra-exposure-review-desk. Render deployment is live at https://exposure-review-desk-jgjm.onrender.com.
 
 ## Implemented
 
@@ -19,8 +19,21 @@ Local implementation and the three requested candidate workflow checks are compl
 - npm audit reported zero vulnerabilities during implementation.
 - Preview started in the main session at http://127.0.0.1:5180/ with API on 8100 and scoring on 8101.
 
-Browser launch was blocked inside the coding sandbox; the main session completed the browser checks successfully. Docker is not installed locally, so container execution and remote CI remain unverified.
+Browser launch was blocked inside the coding sandbox; the main session completed the browser checks successfully. Docker is not installed locally. GitHub Actions successfully built both containers and verified their health and live scoring.
 
-## Next
+## Public deployment verification
 
-Verify GitHub Actions, connect Render, verify account free allowances, deploy and repeat the workflow on a cold public visit. See docs/acceptance.md for the confirmed manual checks. Account limits and public cold-start behavior remain unverified.
+Both services deployed commit `d09ae720466cd84d00a9965f921aaec8b8c771cf` successfully on December 17, 2026, in Frankfurt on the Free plan. Blueprint automatic syncing and service automatic deployments are off.
+
+- App: https://exposure-review-desk-jgjm.onrender.com
+- Scorer: https://exposure-review-scorer-jgjm.onrender.com
+- Blueprint: `exs-dchqnggn74is73anqijg`
+- App service/deploy: `srv-dchqpbhksfps73a6119g` / `dep-dchqpbpksfps73a61210`
+- Scorer service/deploy: `srv-dchqok9ksfps73a5ujvg` / `dep-dchqokpksfps73a5unag`
+- All four browser checks passed against the public URL, covering desktop/mobile investigation, policy switching, organization changes, pagination, URL reload, diagnostics and scoring failure/retry.
+- Public health, live scorer connectivity and 1,211 Payment + Public assets verified.
+- No paid compute, disks or databases were created. Workspace billing controls were not exposed by the connector; account-wide overage settings remain unverified.
+
+## Remaining hosting check
+
+Actual wake-up timing after 15 idle minutes has not been measured. Render documents around one minute; the demo exposes an explicit retry if the scorer is still waking. Manual checks and publication authorization are recorded in docs/acceptance.md.

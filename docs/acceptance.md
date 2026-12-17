@@ -17,3 +17,7 @@ The candidate confirmed completion of the three requested manual checks and auth
 - [x] Switch organizations, try pagination and open Diagnostics.
 
 The expanded checklist above remains available for regression review; mobile and URL behavior passed automated browser checks, but were not separately confirmed by the candidate. Repeat the primary workflow after deployment, including a cold public visit.
+
+## Public verification
+
+All four automated browser checks passed against https://exposure-review-desk-jgjm.onrender.com on December 17, 2026, including desktop and mobile. Both services reported healthy and the public API returned 1,211 Payment + Public assets. Actual idle wake-up timing remains unmeasured.
