@@ -4,7 +4,7 @@ Which cloud assets expose payment data, and why should a reviewer investigate on
 
 [Local demo](http://127.0.0.1:5180/) · [Public payment investigation](http://127.0.0.1:5180/?sensitivity=Payment&exposure=Public) · [GitHub repository](https://github.com/hahatula/sentra-exposure-review-desk)
 
-Public deployment is pending. The repository is prepared for `hahatula/sentra-exposure-review-desk`; creation and push are pending. `VITE_GITHUB_URL` can override the repository link when building a fork.
+The repository is published at `hahatula/sentra-exposure-review-desk`. Public demo deployment is pending. `VITE_GITHUB_URL` can override the repository link when building a fork.
 
 ## Run locally
 

@@ -1,6 +1,6 @@
 # Build status
 
-Local implementation and the three requested candidate workflow checks are complete. The candidate authorized GitHub publication and Render Free deployment. No remote resources have been created yet.
+Local implementation and the three requested candidate workflow checks are complete. The candidate authorized GitHub publication and Render Free deployment. The public GitHub repository is https://github.com/hahatula/sentra-exposure-review-desk. Render deployment is pending account access.
 
 ## Implemented
 
@@ -23,4 +23,4 @@ Browser launch was blocked inside the coding sandbox; the main session completed
 
 ## Next
 
-Publish the repository, replace temporary links, verify Render account free allowances, deploy and repeat the workflow on a cold public visit. See docs/acceptance.md for the confirmed manual checks. Account limits and public cold-start behavior remain unverified.
+Verify GitHub Actions, connect Render, verify account free allowances, deploy and repeat the workflow on a cold public visit. See docs/acceptance.md for the confirmed manual checks. Account limits and public cold-start behavior remain unverified.
